@@ -1,0 +1,30 @@
+# ─────────────────────────────────────────
+#  GenAI Project - Requirements
+#  APIs: xAI (Grok), Google Gemini, Mistral
+#  Feature: Chat / Conversation
+# ─────────────────────────────────────────
+
+# ── AI / LLM SDKs ──────────────────────
+openai                # xAI Grok uses OpenAI-compatible SDK
+google-generativeai   # Google Gemini
+mistralai             # Mistral AI
+
+# ── Web Frameworks ──────────────────────
+flask                 # Flask
+fastapi               # FastAPI
+uvicorn[standard]     # FastAPI ASGI server
+streamlit             # Streamlit UI
+
+# ── Environment & Config ────────────────
+python-dotenv         # .env file থেকে API key load
+
+# ── HTTP Client ─────────────────────────
+httpx                 # Async HTTP (FastAPI er sathe kaje lage)
+requests              # Sync HTTP
+
+# ── Chat History / State ────────────────
+pydantic              # Data validation (FastAPI er jonno must)
+
+# ── Utility ─────────────────────────────
+python-multipart      # FastAPI file upload support
+jinja2                # Flask template rendering
